@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate YAML frontmatter
+        run: |
+          echo "Checking YAML frontmatter in skill files..."
+          for file in .claude/skills/*/SKILL.md; do
+            if [ -f "$file" ]; then
+              echo "Checking $file"
+              # Basic YAML frontmatter check
+              if ! head -1 "$file" | grep -q "^---$"; then
+                echo "ERROR: $file missing YAML frontmatter"
+                exit 1
+              fi
+            fi
+          done
+          echo "All skill files valid"
+
+      - name: Check for secrets
+        run: |
+          echo "Scanning for potential secrets..."
+          if grep -r -E "(api_key|secret|password|token)\s*=" --include="*.md" --include="*.py" . 2>/dev/null | grep -v "example" | grep -v "placeholder"; then
+            echo "WARNING: Potential secrets detected"
+          fi
+          echo "Secret scan complete"

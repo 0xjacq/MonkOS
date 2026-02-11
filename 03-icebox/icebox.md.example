@@ -1,0 +1,41 @@
+# Icebox
+
+Ideas that failed `/monkvalidator` challenge. Includes rejection reasons for future reference.
+
+---
+
+## Format
+
+```yaml
+### [Idea Title]
+- Date: YYYY-MM-DD
+- Score: X.X/10
+
+**Idea Recap:**
+> One-sentence description of the idea. What is it? Who is it for? What's the business model?
+
+**MVP Scope (as proposed):**
+- Bullet list of what was planned for MVP
+
+**Rejection Reason:** [Primary weakness that killed the idea]
+
+**Scores:**
+- Time to Signal: X/10 — [reason]
+- Probability: X/10 — [reason]
+- Unfair Advantage: X/10 — [reason]
+- Asset Capitalization: X/10 — [reason]
+- Distribution: X/10 — [reason]
+
+**Key Research Findings:**
+- [Data point 1]
+- [Data point 2]
+
+**Reconsider If:**
+- [Condition that would change the score]
+
+---
+```
+
+## Rejected Ideas
+
+<!-- Add rejected ideas below this line -->

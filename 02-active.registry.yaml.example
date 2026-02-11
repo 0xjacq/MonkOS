@@ -1,0 +1,13 @@
+# MonkOS Project Registry
+# Tracks all projects linked in 02-active/
+# Auto-updated by monkreport when registering projects
+
+projects: []
+# Example entry:
+# - name: my-project
+#   repo_path: /path/to/your/project
+#   symlink_path: 02-active/my-project
+#   registered: 2025-01-01
+#   status: ACTIVE
+
+last_updated: null

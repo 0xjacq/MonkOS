@@ -1,0 +1,64 @@
+# MonkOS .gitignore
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE/Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.env
+*.egg-info/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Sensitive files (never commit)
+*.pem
+*.key
+credentials.json
+secrets.yaml
+
+# Build outputs
+dist/
+build/
+
+# Local overrides (personal config not for repo)
+.local/
+
+# Generated files (recreated by skills)
+TODAY.md
+06-calendar/today.ics
+
+# Personal data (keep local, not in public repo)
+# Your actual projects, ideas, and history stay private
+02-active/*
+!02-active/.gitkeep
+!02-active/_example/
+05-archive/*
+!05-archive/.gitkeep
+
+# Personal identity (use IDENTITY.txt.example as template)
+IDENTITY.txt
+
+# Personal registry (use 02-active.registry.yaml.example as template)
+02-active.registry.yaml
+
+# Personal icebox data (use icebox.md.example as template)
+03-icebox/icebox.md
